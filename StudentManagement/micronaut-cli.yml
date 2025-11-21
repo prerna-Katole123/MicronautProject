@@ -1,0 +1,6 @@
+profile: service
+defaultPackage: com.example
+---
+micronaut:
+  application:
+    name: StudentManagement
